@@ -1,14 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:0f172a,50:1e3a8a,100:06b6d4&height=200&section=header&text=Seokwon%20Seong&fontSize=56&fontColor=ffffff&fontAlignY=42&desc=Web%20Developer%20%C2%B7%20Builder%20of%20Side%20Projects&descAlignY=62&descSize=17&animation=fadeIn" width="100%" />
+# Hi, I'm Seokwon 👋
 
-<a href="https://github.com/Seongseokwon">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=600&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C+%EC%84%B1%EC%84%9D%EC%9B%90%EC%9E%85%EB%8B%88%EB%8B%A4+%F0%9F%91%8B;5+years+of+building+for+the+web;Vue+%C2%B7+Angular+%C2%B7+NestJS+%C2%B7+Unity;%EB%A7%8C%EB%93%A4%EA%B3%A0+%E2%86%92+%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B3%A0+%E2%86%92+%EA%B0%9C%EC%84%A0%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
-</a>
+**Web Developer · Builder of Side Projects**
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Seongseokwon&style=flat-square&color=06b6d4&label=Profile+Views" />
+만들고 → 배포하고 → 개선합니다
 
 </div>
 
@@ -91,31 +87,14 @@ const seokwon = {
 
 ### 🚀 Now Building
 
-<div align="center">
-
-<a href="https://github.com/Seongseokwon/defense-game"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Seongseokwon&repo=defense-game&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/Seongseokwon/rpg-game"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Seongseokwon&repo=rpg-game&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/Seongseokwon/pacemate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Seongseokwon&repo=pacemate&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/Seongseokwon/loterry-playground"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Seongseokwon&repo=loterry-playground&theme=tokyonight&hide_border=true" /></a>
-
-</div>
+| Project                                                                         | Description      |
+| ------------------------------------------------------------------------------- | ---------------- |
+| 🛡️ [**defense-game**](https://github.com/Seongseokwon/defense-game)             | 웹 디펜스 게임   |
+| ⚔️ [**rpg-game**](https://github.com/Seongseokwon/rpg-game)                     | 2D 방치형 RPG    |
+| 🏃 [**pacemate**](https://github.com/Seongseokwon/pacemate)                     | 러닝 페이스 도구 |
+| 🎰 [**loterry-playground**](https://github.com/Seongseokwon/loterry-playground) | 로또 번호 생성기 |
 
 > 지난 작업물은 [**@sseong-archive**](https://github.com/sseong-archive)에 정리해 두었어요 📦
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Seongseokwon&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Seongseokwon&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<img src="https://streak-stats.demolab.com?user=Seongseokwon&theme=tokyonight&hide_border=true" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Seongseokwon&theme=tokyo-night&hide_border=true&area=true&color=06b6d4&line=06b6d4&point=ffffff&bg_color=1a1b27" />
-
-</div>
 
 ---
 
@@ -126,6 +105,6 @@ const seokwon = {
 <a href="mailto:devswseong@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=06b6d4" /></a>
 <a href="https://github.com/Seongseokwon"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-</div>
+<sub>Thanks for stopping by 👋</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:06b6d4,50:1e3a8a,100:0f172a&height=110&section=footer&text=Thanks%20for%20stopping%20by%20%F0%9F%91%8B&fontSize=20&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%" />
+</div>
