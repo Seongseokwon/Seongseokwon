@@ -1,13 +1,13 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/hero-dark.png" />
-    <img src="./assets/profile/hero-light.png" width="100%" alt="웹 개발자 석원입니다. 작게 만들고, 빨리 배포하고, 계속 고칩니다." />
+    <img src="./assets/profile/hero-light.png" width="100%" alt="웹 개발자 석원입니다. 혼자서, 여러 가지를 만듭니다." />
   </picture>
 </h1>
 
 🏢 **회사에서** 5년 넘게 웹을 개발하고 있어요. 지금은 선박관리 시스템(ERP)의 선원 인사관리·근무기록, 구매·정산 모듈과 항로 예측·전자해도(S-57) R&D를 맡고 있어요.
 
-🌱 **퇴근 후에는** 가계부 앱 **동록**을 혼자 만들고 있어요.
+🌱 **퇴근 후에는** 가계부 앱 **동록**을 만들고 있어요.
 
 🤖 **요즘은** AI 에이전트를 개발팀처럼 굴리는 법과 n8n 자동화에 빠져 있어요.
 
