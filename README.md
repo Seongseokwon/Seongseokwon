@@ -1,110 +1,70 @@
-<div align="center">
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/hero-dark.png" />
+    <img src="./assets/profile/hero-light.png" width="100%" alt="웹 개발자 석원입니다. 혼자서, 여러 가지를 만듭니다." />
+  </picture>
+</h1>
 
-# Hi, I'm Seokwon 👋
+🏢 **회사에서** 5년 넘게 웹을 개발하고 있어요. 지금은 선박관리 시스템(ERP)의 선원 인사관리·근무기록, 구매·정산 모듈과 항로 예측·전자해도(S-57) R&D를 맡고 있어요.
 
-**Web Developer · Builder of Side Projects**
+🌱 **퇴근 후에는** 가계부 앱 **동록**을 만들고 있어요.
 
-만들고 → 배포하고 → 개선합니다
+🤖 **요즘은** AI 에이전트를 개발팀처럼 굴리는 법과 n8n 자동화에 빠져 있어요.
 
-</div>
+## 지금 만드는 것
 
----
+<p><a href="https://donrok.kr">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/donrok/card-dark.png" />
+    <img src="./assets/donrok/card-light.png" width="100%" alt="동록. 내 돈은 따로, 생활비는 함께. iPhone 출시 준비 중" />
+  </picture>
+</a></p>
 
-### 🧑‍💻 About Me
+**동록**은 혼자서도, 둘이서도 쓰는 광고 없는 아이폰 가계부예요. 파트너와 연결해도 개인 기록은 나만 보고, 함께 쓴 돈만 둘이 봐요.
 
-```ts
-const seokwon = {
-  role: "Web Developer (5y+)",
-  work: "해운·선박관리 시스템(ERP) 개발 — 선원 인사관리·근무기록, 구매/정산, 선원 발령, 전자해도 기반 모니터링",
-  side: ["방치형·디펜스 게임", "러닝 훈련 도구", "생활 계산기 & 유틸리티 웹"],
-  interests: ["AI Agent 워크플로우", "자동화", "게임 개발"],
-  motto: "작게 만들고, 빨리 배포하고, 계속 고친다",
-};
-```
+**[donrok.kr에서 자세히 보기 →](https://donrok.kr)**
 
-- 🏢 회사에서는 **선박관리 시스템(ERP)** 의 **선원 인사관리·근무기록**, **구매·정산** 모듈 설계와 개발, 해양 데이터 R&D(항로 예측, 전자해도 S-57)를 맡고 있어요
-- 🎮 퇴근 후에는 **Unity로 2D 방치형 RPG**를 만들고, 웹으로 작은 서비스들을 꾸준히 내보내요
-- 🤖 요즘은 **AI 에이전트를 팀처럼 굴리는 법**과 n8n 자동화에 빠져 있어요
-- 🏃 취미는 러닝이고, 그 덕분에 러닝 관련 도구도 만들고 있어요
+<details>
+<summary><b>📱 앱 화면 펼쳐 보기</b></summary>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🔭 Working on</h4>
-      선박관리 시스템 선원 인사관리·근무기록<br/>
-      구매·정산(Invoice) 모듈 · 항로 예측/전자해도 R&amp;D
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎮 Building</h4>
-      Unity 2D 방치형 RPG<br/>
-      웹 디펜스 게임 · 러닝 페이스 도구
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🌱 Learning</h4>
-      AI Agent 오케스트레이션<br/>
-      n8n 자동화 · 웹 보안
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚡ Fun fact</h4>
-      AI 봇들을 개발팀처럼 굴려요<br/>
-      PM 봇까지 있는 1인 개발팀 🤖
-    </td>
-  </tr>
-</table>
+<br />
 
----
+| 우리 | 홈 | 한 줄 기록 |
+| :---: | :---: | :---: |
+| <img src="./assets/donrok/our-tab.png" width="240" alt="이번 달 공동 지출과 최근 기록이 보이는 우리 화면" /> | <img src="./assets/donrok/home.png" width="240" alt="이번 달 남은 예산과 오늘 기록이 보이는 홈 화면" /> | <img src="./assets/donrok/one-line-confirm.png" width="240" alt="한 줄로 적은 지출을 저장하기 전에 확인하는 화면" /> |
+| 함께 쓴 돈만 둘이 봐요 | 남은 예산을 바로 확인해요 | 한 줄로 적고 확인만 해요 |
 
-### 🛠 Tech Stack
+</details>
 
-<div align="center">
+<details>
+<summary><b>🧩 어떤 기술로 만드는지 보기</b></summary>
+
+<br />
+
+- **앱:** React Native, Expo, TypeScript
+- **서버:** Supabase (PostgreSQL, Edge Functions)
+- **웹:** Cloudflare
+
+</details>
+
+## 기술 스택
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=vue,angular,react,nextjs,ts,js,html,css&perline=8" />
+<img src="./assets/stack/react.svg" width="36" height="36" alt="React" title="React" /> <img src="./assets/stack/nextjs.svg" width="36" height="36" alt="Next.js" title="Next.js" /> <img src="./assets/stack/vuejs.svg" width="36" height="36" alt="Vue" title="Vue" /> <img src="./assets/stack/angular.svg" width="36" height="36" alt="Angular" title="Angular" /> <img src="./assets/stack/typescript.svg" width="36" height="36" alt="TypeScript" title="TypeScript" /> <img src="./assets/stack/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript" /> <img src="./assets/stack/html.svg" width="36" height="36" alt="HTML" title="HTML" /> <img src="./assets/stack/css.svg" width="36" height="36" alt="CSS" title="CSS" />
 
-**Backend & Data**
+**Backend · Data**
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,firebase,python&perline=8" />
+<img src="./assets/stack/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js" /> <img src="./assets/stack/nestjs.svg" width="36" height="36" alt="NestJS" title="NestJS" /> <img src="./assets/stack/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" /> <img src="./assets/stack/supabase.svg" width="36" height="36" alt="Supabase" title="Supabase" /> <img src="./assets/stack/firebase.svg" width="36" height="36" alt="Firebase" title="Firebase" /> <img src="./assets/stack/python.svg" width="36" height="36" alt="Python" title="Python" />
 
-**Desktop · Game · DevOps**
+**Desktop · DevOps**
 
-<img src="https://skillicons.dev/icons?i=electron,unity,cs,githubactions,git,vscode&perline=8" />
+<img src="./assets/stack/electron.svg" width="36" height="36" alt="Electron" title="Electron" /> <img src="./assets/stack/cloudflare.svg" width="36" height="36" alt="Cloudflare" title="Cloudflare" /> <img src="./assets/stack/githubactions.svg" width="36" height="36" alt="GitHub Actions" title="GitHub Actions" /> <img src="./assets/stack/git.svg" width="36" height="36" alt="Git" title="Git" /> <img src="./assets/stack/vscode.svg" width="36" height="36" alt="VS Code" title="VS Code" />
 
-<br/>
-
-<img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" />
-<img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-<img src="https://img.shields.io/badge/maxGraph-1e3a8a?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/GDAL-5CAE58?style=flat-square&logo=osgeo&logoColor=white" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" />
-
-</div>
+**그 밖에** React Native, Expo, TypeORM, Socket.io, maxGraph, GDAL, n8n, Claude
 
 ---
 
-### 🚀 Now Building
+📫 [devswseong@gmail.com](mailto:devswseong@gmail.com)
 
-| Project                                                                         | Description      |
-| ------------------------------------------------------------------------------- | ---------------- |
-| 🛡️ [**defense-game**](https://github.com/Seongseokwon/defense-game)             | 웹 디펜스 게임   |
-| ⚔️ [**rpg-game**](https://github.com/Seongseokwon/rpg-game)                     | 2D 방치형 RPG    |
-| 🏃 [**pacemate**](https://github.com/Seongseokwon/pacemate)                     | 러닝 페이스 도구 |
-| 🎰 [**loterry-playground**](https://github.com/Seongseokwon/loterry-playground) | 로또 번호 생성기 |
-
-> 지난 작업물은 [**@sseong-archive**](https://github.com/sseong-archive)에 정리해 두었어요 📦
-
----
-
-### 📫 Contact
-
-<div align="center">
-
-<a href="mailto:devswseong@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=06b6d4" /></a>
-<a href="https://github.com/Seongseokwon"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<sub>Thanks for stopping by 👋</sub>
-
-</div>
+📦 지난 작업물은 [@sseong-archive](https://github.com/sseong-archive)
